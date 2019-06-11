@@ -1,6 +1,6 @@
 ## Overview
 
-[Background & Research](#background-&-research)  
+[Background & Research](#background-research)  
 [Why](#why)  
 [How](#how)  
 [Requirements](#requirements)  
