@@ -1,7 +1,3 @@
-# Design Spec
-
-Feature description with embedded prototypes.
-
 ## Overview
 
 [Background & Research](#background-&-research)  
